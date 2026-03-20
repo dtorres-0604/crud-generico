@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CrudGenerico.Api/CrudGenerico.Api.csproj" />
+  <Project Path="CrudGenerico.Tests/CrudGenerico.Tests.csproj" />
+</Solution>
